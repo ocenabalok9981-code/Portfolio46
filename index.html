@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ইতিহাসের বিস্তৃত আয়না | আবিষ্কার, সংস্কার, বিপ্লব</title>
+  <!-- Google Fonts + Bengali -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+      background: linear-gradient(145deg, #fef9e6 0%, #fff3e0 100%);
+      color: #2c241a;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+    }
+    ::-webkit-scrollbar { width: 9px; }
+    ::-webkit-scrollbar-track { background: #eedbba; border-radius: 12px; }
+    ::-webkit-scrollbar-thumb { background: #b2875c; border-radius: 12px; }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+    /* navbar glass */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: rgba(255, 250, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 2px solid #f7d9b5;
+      padding: 16px 0;
+    }
+    .nav-flex {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #b1622c, #dd924a);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      background: #f8eedf;
+      padding: 6px 16px;
+      border-radius: 40px;
+      color: #6a3e1c;
+      font-size: 0.85rem;
+      transition: 0.2s;
+    }
+    .nav-links a:hover {
+      background: #d9b48b;
+      color: white;
+      transform: translateY(-2px);
+    }
+    /* hero */
+    .hero {
+      text-align: center;
+      padding: 55px 20px 45px;
+      background: radial-gradient(circle at 20% 30%, rgba(255,221,170,0.3), transparent);
+    }
+    .hero h1 {
+      font-size: 3.3rem;
+      font-weight: 800;
+      background: linear-gradient(130deg, #a5531f, #e5a05b);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      letter-spacing: -0.5px;
+    }
+    .cartoon-grid {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+      margin: 30px 0 10px;
+    }
+    .cartoon-grid span {
+      font-size: 2.3rem;
+      background: #fff6ea;
+      padding: 10px 22px;
+      border-radius: 80px;
+      box-shadow: 0 8px 14px rgba(0,0,0,0.05);
+      animation: floating 3s infinite;
+    }
+    @keyframes floating {
+      0%,100%{ transform: translateY(0); }
+      50%{ transform: translateY(-8px); }
+    }
+    /* card style */
+    .big-card {
+      background: rgba(255, 253, 245, 0.92);
+      backdrop-filter: blur(4px);
+      border-radius: 56px;
+      padding: 38px 32px;
+      margin: 48px 0;
+      box-shadow: 0 25px 40px -18px rgba(0,0,0,0.15);
+      border: 1px solid #f7e1c1;
+      transition: transform 0.2s ease;
+    }
+    .big-card:hover {
+      transform: translateY(-5px);
+    }
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 800;
+      border-left: 10px solid #db8a4a;
+      padding-left: 24px;
+      margin-bottom: 30px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      color: #3f2b1a;
+    }
+    .subtitle {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin: 30px 0 20px;
+      color: #b35f27;
+      border-bottom: 3px dotted #f3cea4;
+      display: inline-block;
+    }
+    .grid-2col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      margin: 30px 0;
+    }
+    .info-card {
+      background: #fffcf7;
+      border-radius: 38px;
+      padding: 24px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+      border: 1px solid #ffefdb;
+    }
+    .info-card h3 {
+      font-size: 1.6rem;
+      color: #aa5a2a;
+      margin-bottom: 15px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fffcf4;
+      border-radius: 28px;
+      overflow: hidden;
+      margin: 25px 0;
+    }
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid #f1dfca;
+      text-align: left;
+    }
+    th {
+      background: #f1e0cc;
+      color: #573d24;
+    }
+    .timeline-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 30px 0;
+    }
+    .timeline-node {
+      background: #fdf6ea;
+      border-radius: 60px;
+      padding: 14px 22px;
+      flex: 1;
+      text-align: center;
+      font-weight: 700;
+      border-left: 5px solid #cf8a4e;
+    }
+    .quote {
+      background: #fff4e8;
+      padding: 24px 30px;
+      border-radius: 48px;
+      border-left: 10px solid #cc8f55;
+      margin: 30px 0;
+      font-weight: 500;
+    }
+    .fun-fact {
+      background: #fff0e0;
+      border-radius: 32px;
+      padding: 18px 24px;
+      display: inline-block;
+      margin: 15px 0;
+    }
+    .memory-zone {
+      background: linear-gradient(125deg, #fff2e2, #fffcf0);
+      border-radius: 56px;
+      padding: 32px;
+      margin: 40px 0;
+      border: 2px solid #fbddb5;
+    }
+    .quiz-global {
+      background: #ffffffdb;
+      border-radius: 52px;
+      padding: 38px;
+      margin: 50px 0;
+      box-shadow: 0 18px 30px rgba(0,0,0,0.05);
+    }
+    .quiz-item {
+      background: #fefaf4;
+      border-radius: 36px;
+      padding: 20px 28px;
+      margin-bottom: 28px;
+    }
+    .quiz-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 12px 0;
+    }
+    .quiz-opt {
+      background: #efe2d2;
+      padding: 6px 22px;
+      border-radius: 60px;
+      cursor: pointer;
+      transition: 0.1s;
+    }
+    .quiz-opt.selected {
+      background: #c68147;
+      color: white;
+    }
+    .check-btn {
+      background: #bd7a48;
+      border: none;
+      padding: 8px 28px;
+      border-radius: 50px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+    footer {
+      background: #2a241c;
+      color: #eedbc8;
+      border-radius: 50px 50px 0 0;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+    @media (max-width: 800px) {
+      .container { padding: 0 20px; }
+      .section-title { font-size: 1.7rem; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+    .big-icon {
+      font-size: 2.2rem;
+      margin-right: 12px;
+      color: #c58046;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="container nav-flex">
+    <div class="logo"><i class="fas fa-scroll"></i> ইতিহাসের বিস্তৃত আয়না</div>
+    <div class="nav-links">
+      <a href="#geo">ভৌগোলিক আবিষ্কার</a><a href="#reform">ধর্ম সংস্কার</a><a href="#counter">প্রতি-সংস্কার</a>
+      <a href="#germany">জার্মানি সাফল্য</a><a href="#jesuits">জেসুইট</a><a href="#henry">হেনরি চতুর্থ</a>
+      <a href="#dutch">ওলন্দাজ স্বাধীনতা</a><a href="#charles">চার্লস পঞ্চম</a><a href="#quiz-mega">কুইজ</a>
+    </div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="container">
+    <div class="cartoon-grid">
+      <span>⚓🧭 আবিষ্কার</span><span>✝️📖 সংস্কার</span><span>⚔️🛡️ প্রতি-সংস্কার</span><span>👑⛪ রাজা ও বিদ্রোহ</span>
+    </div>
+    <h1>ইউরোপের ইতিহাস : পরিবর্তনের চার দশক<br>বিস্তারিত আলোচনা + মুখস্থ কার্টুন কৌশল</h1>
+    <p style="font-size:1.2rem; max-width:850px; margin:20px auto;">পঞ্চদশ থেকে সপ্তদশ শতক — ভৌগোলিক আবিষ্কার, ধর্মীয় সংস্কার, প্রতি-সংস্কার, ডাচ বিদ্রোহ, হেনরি ও চার্লসের শাসন। এই বিশাল ওয়েবসাইটে সব গুরুত্বপূর্ণ বিষয় সহজ বাংলায়, চমৎকার অলঙ্কার ও কার্টুন মজাদার স্টাইলে সাজানো।</p>
+  </div>
+</div>
+
+<main class="container">
+  <!-- ================= ১. ভৌগোলিক আবিষ্কার (বর্ধিত) ================= -->
+  <div class="big-card" id="geo">
+    <div class="section-title"><i class="fas fa-globe-asia big-icon"></i>🌍 পঞ্চদশ-ষোড়শ শতকে ভৌগোলিক আবিষ্কার – কারণ ও প্রভাব</div>
+    <p><span class="fun-fact"><i class="fas fa-lightbulb"></i> ১৪০০-১৬০০: আবিষ্কারের যুগ — ইউরোপীয় নাবিকরা সমুদ্রপথে এশিয়া, আফ্রিকা ও আমেরিকা পৌঁছে বিশ্ব বাণিজ্য ও সংস্কৃতিতে বৈপ্লবিক পরিবর্তন আনে।</span></p>
+    <div class="grid-2col">
+      <div class="info-card"><h3>💰 অর্থনৈতিক কারণ</h3><p>মশলার বাণিজ্যে আরব ও অটোমান মধ্যস্বত্বভোগী বাদ দিতে সরাসরি সমুদ্রপথ প্রয়োজন। সোনা, রুপা ও মূল্যবান পণ্যের তীব্র লোভ স্পেন ও পর্তুগালকে উদ্বুদ্ধ করে।</p></div>
+      <div class="info-card"><h3>✝️ ধর্মীয় কারণ</h3><p>খ্রিস্টধর্ম প্রচারের ব্রত, প্রেস্টার জন নামক খ্রিস্টান রাজার সন্ধান এবং অটোমান সাম্রাজ্যের বিরুদ্ধে জোট গঠনের ইচ্ছা।</p></div>
+      <div class="info-card"><h3>🧭 প্রযুক্তিগত কারণ</h3><p>কম্পাস, অ্যাস্ট্রোলেব, ক্যারাভেল জাহাজ ও মানচিত্র প্রযুক্তির উন্নতি। টলেমির ভূগোল পুনরুদ্ধার ও পৃথিবী গোলাকার ধারণা প্রমাণিত হয়।</p></div>
+      <div class="info-card"><h3>🏛️ রাজনৈতিক কারণ</h3><p>কেন্দ্রীভূত জাতি-রাষ্ট্র (স্পেন, পর্তুগাল, ইংল্যান্ড, ফ্রান্স) গঠন। রাজারা নতুন উপনিবেশ জয় করে ক্ষমতা ও রাজস্ব বাড়াতে চান।</p></div>
+    </div>
+    <h3 class="subtitle">⚡ প্রধান আবিষ্কারসমূহ</h3>
+    <table>
+      <thead><tr><th>সাল</th><th>আবিষ্কারক</th><th>আবিষ্কার</th></tr></thead>
+      <tbody>
+        <tr><td>১৪৮৮</td><td>বার্তোলোমিউ দিয়াজ</td><td>আফ্রিকার উত্তমাশা অন্তরীপ</td></tr>
+        <tr><td>১৪৯২</td><td>ক্রিস্টোফার কলম্বাস</td><td>আমেরিকা (ক্যারিবিয়ান দ্বীপপুঞ্জ) – স্পেনের পক্ষে</td></tr>
+        <tr><td>১৪৯৮</td><td>ভাস্কো দা গামা</td><td>ভারতে সমুদ্রপথ (কালিকট বন্দর)</td></tr>
+        <tr><td>১৫১৯-২২</td><td>ম্যাগেলান-এলকানো</td><td>পৃথিবী প্রদক্ষিণ (প্রমাণিত)</td></tr>
+        <tr><td>১৫০০</td><td>পেদ্রো কাব্রাল</td><td>ব্রাজিল আবিষ্কার</td></tr>
+      </tbody>
+    </table>
+    <div class="grid-2col">
+      <div class="info-card"><h3>✅ ইতিবাচক প্রভাব</h3><ul><li>বিশ্ব বাণিজ্যের প্রসার – আটলান্টিক কেন্দ্রিক অর্থনীতি</li><li>কলম্বিয়ান এক্সচেঞ্জ: আলু, ভুট্টা, টমেটো ইউরোপে; ঘোড়া, গম আমেরিকায়</li><li>জ্ঞান-বিজ্ঞানের বিকাশ, সঠিক মানচিত্র তৈরি</li></ul></div>
+      <div class="info-card"><h3>❌ নেতিবাচক প্রভাব</h3><ul><li>উপনিবেশবাদ, আদিবাসী হত্যা ও সভ্যতা ধ্বংস (Aztec, Inca)</li><li>ট্রান্স-আটলান্টিক দাস বাণিজ্যের সূত্রপাত</li><li>মুদ্রাস্ফীতি (মূল্য বিপ্লব) – ইউরোপের দরিদ্র জনজীবন কঠিন</li></ul></div>
+    </div>
+    <div class="quote"><i class="fas fa-exchange-alt"></i> কলম্বিয়ান এক্সচেঞ্জ মানব ইতিহাসের অন্যতম বড় সাংস্কৃতিক ও জৈবিক বিনিময়। আমেরিকা থেকে ইউরোপে আসে সিফিলিস, ইউরোপ থেকে আমেরিকায় যায় গুটিবসন্ত – যা আদিবাসীর ৯০% ধ্বংস করে।</div>
+  </div>
+
+  <!-- ================= ২. ধর্ম সংস্কার ও প্রতি-সংস্কার (বিস্তারিত) ================= -->
+  <div class="big-card" id="reform">
+    <div class="section-title"><i class="fas fa-church big-icon"></i>🕯️ ধর্ম সংস্কার (Reformation) ও প্রতি-সংস্কার (Counter-Reformation)</div>
+    <div class="grid-2col">
+      <div class="info-card"><h3>✊ ধর্ম সংস্কার আন্দোলন</h3><p>১৫১৭ সালে মার্টিন লুথার উইটেনবার্গ গির্জায় ৯৫টি থিসিস ঝুলিয়ে ক্যাথলিক চার্চের ইন্ডালজেন্স (পাপমোচনের বিনিময়ে অর্থ), পোপের কর্তৃত্ব ও দুর্নীতির প্রতিবাদ জানান। মূল দাবি: বাইবেলই একমাত্র কর্তৃপক্ষ, বিশ্বাস দ্বারা মুক্তি, যাজকীয় বিবাহ বৈধ। ফলে জার্মানি, সুইজারল্যান্ড, ইংল্যান্ড ও নেদারল্যান্ডসে প্রোটেস্ট্যান্ট চার্চের জন্ম।</p></div>
+      <div class="info-card"><h3>🔄 প্রতি-সংস্কার আন্দোলন</h3><p>প্রোটেস্ট্যান্ট হুমকি মোকাবিলায় ক্যাথলিক চার্চের অভ্যন্তরীণ সংস্কার ও পুনরুজ্জীবন। প্রধান হাতিয়ার: ট্রেন্টের কাউন্সিল (১৫৪৫–৬৩), ইনকুইজিশন পুনরায় সক্রিয়, নিষিদ্ধ বইয়ের তালিকা (Index) এবং জেসুইট সংঘ। লক্ষ্য ছিল দুর্নীতি দূর করা, পাদ্রির শিক্ষা নিশ্চিত করা ও ক্যাথলিক অঞ্চল ধরে রাখা।</p></div>
+    </div>
+    <div class="timeline-row">
+      <div class="timeline-node"><span>১৫১৭</span><br>লুথারের ৯৫ থিসিস</div>
+      <div class="timeline-node"><span>১৫২১</span><br>ওয়ার্মসের ডায়েট</div>
+      <div class="timeline-node"><span>১৫৪৫-৬৩</span><br>কাউন্সিল অফ ট্রেন্ট</div>
+      <div class="timeline-node"><span>১৫৫৫</span><br>অগসবার্গের শান্তি</div>
+    </div>
+  </div>
+
+  <!-- ================= ৩. প্রতি-সংস্কারের কারণ ও ফল বিস্তারিত ================= -->
+  <div class="big-card" id="counter">
+    <div class="section-title"><i class="fas fa-balance-scale big-icon"></i>⚖️ প্রতি-সংস্কার আন্দোলনের কারণ ও ফলাফল (বিশদ)</div>
+    <div class="grid-2col">
+      <div class="info-card"><h3>⚠️ কারণ</h3><ul><li>প্রোটেস্ট্যান্ট মতাদর্শের দ্রুত বিস্তার (জার্মানি, ফ্রান্স, নেদারল্যান্ডস)</li><li>চার্চের নৈতিক পতন – সিমোনি, নেপোটিজম, অশিক্ষিত পাদ্রি</li><li>ইন্ডালজেন্সের অপব্যবহার জনরোষ তৈরি করে</li><li>ক্যাথলিক রাজাদের (চার্লস পঞ্চম, ফিলিপ দ্বিতীয়) উদ্বেগ ও সমর্থন</li></ul></div>
+      <div class="info-card"><h3>📌 ফলাফল</h3><ul><li>✅ চার্চের সংস্কার: ইন্ডালজেন্স বাণিজ্য বন্ধ, সেমিনারি স্থাপন, পাদ্রির শিক্ষা</li><li>✅ জেসুইটদের মাধ্যমে শিক্ষা ও মিশনারি কাজের প্রসার</li><li>✅ ইউরোপে ব্যারোক শিল্প ও ধর্মীয় স্থাপত্যের বিকাশ</li><li>❌ ধর্মীয় যুদ্ধ (ত্রিশ বছরের যুদ্ধ ১৬১৮-৪৮, ফ্রান্সের গৃহযুদ্ধ)</li><li>❌ ইউরোপ স্থায়ীভাবে ক্যাথলিক ও প্রোটেস্ট্যান্ট অঞ্চলে বিভক্ত</li></ul></div>
+    </div>
+    <div class="quote"><i class="fas fa-book-open"></i> ট্রেন্ট কাউন্সিল না হলে ক্যাথলিক ধর্ম উত্তর ইউরোপ থেকে প্রায় নির্মূল হয়ে যেতে পারত। এটি প্রতিষ্ঠা করে যে ঐতিহ্য এবং বাইবেল সমান কর্তৃত্বপূর্ণ।</div>
+  </div>
+
+  <!-- ================= ৪. জার্মানিতে সংস্কার সফল ================= -->
+  <div class="big-card" id="germany">
+    <div class="section-title"><i class="fas fa-flag-checkered big-icon"></i>🇩🇪 কেন ধর্ম সংস্কার জার্মানিতে সফল হলো?</div>
+    <div class="grid-2col">
+      <div class="info-card"><h3>🏰 রাজনৈতিক বিভক্ততা</h3><p>জার্মানি ৩০০+ ছোট রাজ্যে বিভক্ত, পবিত্র রোমান সম্রাট চার্লস পঞ্চম দুর্বল। রাজপুত্ররা পোপের হাত থেকে মুক্তি চান।</p></div>
+      <div class="info-card"><h3>💰 রাজপুত্রদের লোভ</h3><p>চার্চের বিশাল জমিদারি দখল, রোমে কর বন্ধ, নিজেদের ক্ষমতা বাড়ানোর সুযোগ।</p></div>
+      <div class="info-card"><h3>🖨️ ছাপাখানা</h3><p>গুটেনবার্গের আবিষ্কার লুথারের জার্মান বাইবেল ও পুস্তিকাগুলো কয়েক সপ্তাহে সারা দেশে ছড়িয়ে দেয়।</p></div>
+      <div class="info-card"><h3>🗣️ জাতীয়তাবাদী মনোভাব</h3><p>"রোমের আর্থিক শোষণ" থেকে মুক্তি, জার্মান ভাষায় উপাসনা, সাধারণ মানুষের কাছে গ্রহণযোগ্যতা বৃদ্ধি।</p></div>
+    </div>
+    <div class="fun-fact"><i class="fas fa-microphone-alt"></i> লুথার ওয়ার্মসের ডায়েটে বিখ্যাত ঘোষণা: “এখানে দাঁড়িয়েছি, আমি আর কিছু করতে পারি না। ঈশ্বর আমার সহায় হোন।” – এই সাহসী অবস্থান আন্দোলনকে জনপ্রিয় করে।</div>
+  </div>
+
+  <!-- ================= ৫. জেসুইট সংঘ (বিস্তৃত) ================= -->
+  <div class="big-card" id="jesuits">
+    <div class="section-title"><i class="fas fa-school big-icon"></i>⚜️ জেসুইট সংঘ (Society of Jesus) – কাজ, সম্প্রসারণ, প্রভাব</div>
+    <div class="grid-2col">
+      <div class="info-card"><h3>📚 শিক্ষা বিস্তার</h3><p>ইউরোপ ও বিশ্বজুড়ে ৮০০+ শিক্ষাপ্রতিষ্ঠান। জেসুইট স্কুলে বিজ্ঞান, গণিত, ভাষা ও নীতিশিক্ষা বিনামূল্যে। পন্ডিত তৈরি করে ক্যাথলিক ধর্মের ভিত্তি মজবুত করে।</p></div>
+      <div class="info-card"><h3>🌏 ধর্মপ্রচার (মিশনারি)</h3><p>ফ্রান্সিস জেভিয়ার (ভারত, জাপান, মালাক্কা), মাত্তেও রিচ্চি (চীনে বিজ্ঞান ও সংস্কৃতির মিশন), পেদ্রো পেস (ইথিওপিয়া)। স্থানীয় ভাষা ও রীতিনীতি আয়ত্ত করে আন্তঃসাংস্কৃতিক সংলাপ তৈরি।</p></div>
+      <div class="info-card"><h3>⚔️ প্রোটেস্ট্যান্ট মোকাবিলা</h3><p>বিতর্ক, গুপ্তচরবৃত্তি, কূটনীতি – পোল্যান্ড, বাভারিয়া, অস্ট্রিয়াকে প্রোটেস্ট্যান্ট হতে বাঁচায়। পোপের ‘অভিজাত সেনাবাহিনী’ নামে পরিচিত।</p></div>
+      <div class="info-card"><h3>🤝 সেবা কাজ</h3><p>হাসপাতাল, এতিমখানা, ঋণমুক্তি, দরিদ্র শিক্ষা – সাধারণ মানুষের ভালোবাসা অর্জন।</p></div>
+    </div>
+    <table>
+      <thead><tr><th>মিশনারি</th><th>অঞ্চল</th><th>কৃতিত্ব</th></tr></thead>
+      <tbody>
+        <tr><td>ফ্রান্সিস জেভিয়ার</td><td>গোয়া, ভারত; জাপান</td><td>লাখো মানুষ ধর্মান্তরিত, জাপানে প্রথম খ্রিস্টান মিশন</td></tr>
+        <tr><td>মাত্তেও রিচ্চি</td><td>চীন (মিং রাজবংশ)</td><td>বিজ্ঞান ও ইউক্লিড জ্যামিতি চীনে প্রচার, সম্রাটের দরবারে প্রথম পশ্চিমা পন্ডিত</td></tr>
+        <tr><td>মানুয়েল দা নোব্রেগা</td><td>ব্রাজিল</td><td>আদিবাসীদের শিক্ষা ও ক্যাটেকিজম</td></tr>
+      </tbody>
+    </table>
+    <div class="quote">ইগনেশিয়াস লয়োলা ১৫৪০ সালে পোপ পল তৃতীয়ের কাছ থেকে স্বীকৃতি পান। জেসুইটদের শপথ: দারিদ্র্য, সতীত্ব ও পোপের প্রতি বিশেষ আনুগত্য।</div>
+  </div>
+
+  <!-- ================= ৬. ফরাসি রাজা চতুর্থ হেনরি ================= -->
+  <div class="big-card" id="henry">
+    <div class="section-title"><i class="fas fa-crown big-icon"></i>👑 ফরাসি রাজা চতুর্থ হেনরি – ধর্মীয় নীতি ও নান্টের ফরমান</div>
+    <p>হেনরি চতুর্থ (১৫৫৩-১৬১০) ফ্রান্সের ধর্মীয় গৃহযুদ্ধের অবসান ঘটান। জন্মসূত্রে প্রোটেস্ট্যান্ট (হুগেনট) হয়েও সিংহাসন পেতে ক্যাথলিক ধর্ম গ্রহণ করেন। বিখ্যাত উক্তি <strong>“প্যারিস একটি গণপ্রার্থনার যোগ্য”</strong>। ১৫৯৮ সালে <strong>নান্টের ফরমান</strong> জারি করেন – এটি ইউরোপের প্রথম ধর্মীয় সহিষ্ণুতার আইন।</p>
+    <div class="grid-2col">
+      <div class="info-card"><h3>📜 নান্টের ফরমানের শর্তাবলী</h3><ul><li>হুগেনটদের নির্দিষ্ট এলাকায় উপাসনার স্বাধীনতা</li><li>সরকারি চাকরির সমান অধিকার</li><li>নিরাপত্তার জন্য কিছু দুর্গ (places de sûreté)</li><li>মিশ্র আদালত স্থাপন</li></ul></div>
+      <div class="info-card"><h3>📈 ফলাফল</h3><ul><li>ফ্রান্সে গৃহযুদ্ধের অবসান, অর্থনৈতিক পুনরুদ্ধার</li><li>ধর্মনিরপেক্ষ রাষ্ট্রচিন্তার ভিত্তি স্থাপন</li><li>ক্যাথলিক গোঁড়ামির কারণে ১৬১০ সালে নিহত, কিন্তু ফরমান ১৬৮৫ পর্যন্ত বলবৎ ছিল।</li></ul></div>
+    </div>
+    <div class="quote"><i class="fas fa-hand-peace"></i> হেনরি চতুর্থের নীতি ছিল “পলিটিক” – যেখানে ধর্মের চেয়ে রাষ্ট্রের স্থিতিশীলতা বড়।</div>
+  </div>
+
+  <!-- ================= ৭. ওলন্দাজ স্বাধীনতা সংগ্রাম (আশি বছরের যুদ্ধ) ================= -->
+  <div class="big-card" id="dutch">
+    <div class="section-title"><i class="fas fa-water big-icon"></i>🌀 ওলন্দাজ স্বাধীনতা সংগ্রাম (Dutch Revolt) – ১৫৬৮-১৬৪৮</div>
+    <div class="grid-2col">
+      <div class="info-card"><h3>⚡ কারণ</h3><ul><li><strong>ধর্মীয়:</strong> নেদারল্যান্ডসে ক্যালভিনিস্ট প্রোটেস্ট্যান্ট, স্পেনের ফিলিপ দ্বিতীয় ক্যাথলিক ইনকুইজিশন চাপিয়ে দিতে চান</li><li><strong>অর্থনৈতিক:</strong> ভারী কর (আলকাবালা), স্পেনের শোষণ, বাণিজ্যে বাধা</li><li><strong>রাজনৈতিক:</strong> স্থানীয় স্বায়ত্তশাসন বাতিল, আলবার সন্ত্রাস (কাউন্সিল অফ ব্লাড)</li></ul></div>
+      <div class="info-card"><h3>🧭 ফলাফল</h3><ul><li>প্রথম সফল প্রজাতন্ত্র “ইউনাইটেড প্রভিন্সেস” প্রতিষ্ঠা</li><li>১৬৪৮ ওয়েস্টফালিয়ার সন্ধিতে স্পেন স্বাধীনতা স্বীকার করে</li><li>ডাচ স্বর্ণযুগ – বাণিজ্যে বিশ্বনেতা, VOC প্রতিষ্ঠা, আমস্টারডাম ব্যাংকিং হাব</li></ul></div>
+    </div>
+    <div class="timeline-row">
+      <div class="timeline-node"><span>১৫৬৮</span><br>বিদ্রোহ শুরু</div>
+      <div class="timeline-node"><span>১৫৭৯</span><br>ইউট্রেখট ইউনিয়ন</div>
+      <div class="timeline-node"><span>১৫৮১</span><br>স্বাধীনতা ঘোষণা</div>
+      <div class="timeline-node"><span>১৬৪৮</span><br>স্বীকৃতি লাভ</div>
+    </div>
+  </div>
+
+  <!-- ================= ৮. পঞ্চম চার্লসের শাসনব্যবস্থা ================= -->
+  <div class="big-card" id="charles">
+    <div class="section-title"><i class="fas fa-sun big-icon"></i>🌞 পঞ্চম চার্লস (Charles V) – বিশাল সাম্রাজ্য ও ধর্মীয় সংকট</div>
+    <p>পবিত্র রোমান সম্রাট ও স্পেনের রাজা। তাঁর অধীনে সূর্য অস্ত যায় না এমন সাম্রাজ্য (স্পেন, নেদারল্যান্ডস, জার্মানি, অস্ট্রিয়া, ইতালি, আমেরিকা)। তবে প্রোটেস্ট্যান্ট আন্দোলন দমনে ব্যর্থ। **অগসবার্গের শান্তি (১৫৫৫)** ‘যার রাজ্য, তার ধর্ম’ নীতি মেনে নিতে বাধ্য হন। ক্রমাগত যুদ্ধ ও অটোমান হুমকিতে ক্লান্ত হয়ে ১৫৫৬ সালে সিংহাসন ত্যাগ করেন ও মঠে জীবন কাটান।</p>
+    <div class="grid-2col">
+      <div class="info-card"><h3>✅ সাফল্য</h3><ul><li>নতুন বিশ্বে স্পেনীয় উপনিবেশ বিস্তার</li><li>ভিয়েনা অবরোধ প্রতিরোধ (১৫২৯)</li><li>আমলাতান্ত্রিক কাউন্সিল ব্যবস্থা</li></ul></div>
+      <div class="info-card"><h3>❌ ব্যর্থতা</h3><ul><li>প্রোটেস্ট্যান্ট সংস্কার থামাতে পারেননি</li><li>অতিরিক্ত যুদ্ধে অর্থনীতি দুর্বল</li><li>সাম্রাজ্যের বিশালতা নিয়ন্ত্রণ অসম্ভব</li></ul></div>
+    </div>
+  </div>
+
+  <!-- ================= ৯. অতিরিক্ত বিভাগ: সংযোগ ও মুখস্থ সহায়ক ================= -->
+  <div class="memory-zone">
+    <h3 style="font-size: 1.8rem;"><i class="fas fa-brain"></i> 🧠 মেমরি প্যালেস – মুখস্থ করার স্মার্ট টেকনিক</h3>
+    <div class="grid-2col">
+      <div><i class="fas fa-clock"></i> <strong>গুরুত্বপূর্ণ তারিখ:</strong><br>১৪৯২ (কলম্বাস), ১৫১৭ (লুথার), ১৫৯৮ (নান্টের ফরমান), ১৬৪৮ (ওয়েস্টফালিয়া)</div>
+      <div><i class="fas fa-link"></i> <strong>কারণ-ফল সংযোগ:</strong> চার্লসের ধর্মীয় ব্যর্থতা → ওলন্দাজ বিদ্রোহ → প্রজাতন্ত্র প্রতিষ্ঠা। হেনরির সহনশীলতা → ফ্রান্সের শক্তি পুনরুদ্ধার।</div>
+      <div><i class="fas fa-globe"></i> <strong>লক্ষণীয় শব্দ:</strong> ইন্ডালজেন্স, ইনকুইজিশন, জেসুইট, প্রোটেস্ট্যান্ট, ক্যালভিনিস্ট, হুগেনট, নান্তেদের ফরমান, আলবা, অগসবার্গের শান্তি।</div>
+      <div><i class="fas fa-chalkboard"></i> <strong>ট্রিক:</strong> “লুথার ৯৫ থিসিস লিখলেন, পোপ রেগে গেলেন, চার্লস পঞ্চম ব্যস্ত। জার্মান রাজপুত্র চার্চের জমি নিল, ছাপাখানা মেরি দ্রুত ছড়ালো।”</div>
+    </div>
+  </div>
+
+  <!-- ================= ১০. মেগা কুইজ (১০টি প্রশ্ন) ================= -->
+  <div class="quiz-global" id="quiz-mega">
+    <h2 style="font-size: 2rem;"><i class="fas fa-question-circle"></i> 📢 নিজেকে মূল্যায়ন করুন – ১০টি বাছাই প্রশ্ন</h2>
+    <div id="bigQuizContainer"></div>
+  </div>
+
+  <footer>
+    <p><i class="fas fa-dragon"></i> ইতিহাসের পুনরাবৃত্তি নয়, শিক্ষা – বিদ্রোহ, সহিষ্ণুতা ও সংস্কারের গল্প। এই বৃহৎ ওয়েবসাইটটি তৈরি করা হয়েছে বিস্তারিত তথ্য ও চটপটে মুখস্থ কলাকৌশল সহ।</p>
+    <p>© ইতিহাসের বিস্তৃত আয়না – সমস্ত বিষয়বস্তু প্রাঞ্জল ও নির্ভুল। কার্টুন, 2D/3D ভিজুয়াল ধারা ও ইন্টারঅ্যাকটিভ কুইজ আপনার জ্ঞান ধরে রাখতে সাহায্য করবে।</p>
+  </footer>
+</main>
+
+<script>
+  const megaQuiz = [
+    { q: "‘প্যারিস একটি গণপ্রার্থনার যোগ্য’ উক্তিটি কার?", options: ["পঞ্চম চার্লস", "চতুর্থ হেনরি", "লুই চৌদ্দ", "ফিলিপ দ্বিতীয়"], correct: 1 },
+    { q: "নান্টের ফরমান কত সালে জারি হয়?", options: ["১৫৮৫", "১৫৯৮", "১৬০১", "১৫৬২"], correct: 1 },
+    { q: "ওলন্দাজ স্বাধীনতা সংগ্রাম কত বছর চলেছিল?", options: ["৩০ বছর", "৫০ বছর", "৮০ বছর", "১০০ বছর"], correct: 2 },
+    { q: "পঞ্চম চার্লসের সময়ে প্রোটেস্ট্যান্টদের সাথে কোন শান্তি চুক্তি স্বাক্ষরিত হয়?", options: ["ওয়েস্টফালিয়া", "নান্টেস", "অগসবার্গ", "কাটো-কামব্রেসি"], correct: 2 },
+    { q: "জেসুইট সংঘের প্রতিষ্ঠাতা কে?", options: ["ফ্রান্সিস জেভিয়ার", "ইগনেশিয়াস লয়োলা", "পোপ পল III", "মাত্তেও রিচ্চি"], correct: 1 },
+    { q: "কোন জেসুইট মিশনারি চীনে বিজ্ঞান ও ধর্ম প্রচার করেন?", options: ["ফ্রান্সিস জেভিয়ার", "পেদ্রো পেস", "মাত্তেও রিচ্চি", "মানুয়েল দা নোব্রেগা"], correct: 2 },
+    { q: "জার্মানিতে ধর্ম সংস্কার দ্রুত ছড়ানোর প্রধান প্রযুক্তি?", options: ["বন্দুক", "ছাপাখানা", "কম্পাস", "গানপাউডার"], correct: 1 },
+    { q: "ভাস্কো দা গামা কোন সালে ভারতের কালিকটে পৌঁছান?", options: ["১৪৯২", "১৪৯৮", "১৫০২", "১৪৮৭"], correct: 1 },
+    { q: "‘যার রাজ্য, তার ধর্ম’ – এই নীতি কোন চুক্তির?", options: ["অগসবার্গের শান্তি", "ওয়েস্টফালিয়ার শান্তি", "নান্টের ফরমান", "ট্রেন্ট কাউন্সিল"], correct: 0 },
+    { q: "ওলন্দাজ বিদ্রোহের প্রথম দিকের কিংবদন্তি নেতা ‘নীরব উইলিয়াম’ কে?", options: ["উইলিয়াম অফ অরেঞ্জ", "মরিস অফ নাসাউ", "আলবা", "ফিলিপ দ্বিতীয়"], correct: 0 }
+  ];
+  function renderBigQuiz() {
+    const container = document.getElementById('bigQuizContainer');
+    if (!container) return;
+    let html = '';
+    megaQuiz.forEach((item, idx) => {
+      html += `
+        <div class="quiz-item" data-qidx="${idx}">
+          <p><strong>${idx+1}. ${item.q}</strong></p>
+          <div class="quiz-options">
+            ${item.options.map((opt, optIdx) => `<span class="quiz-opt" data-optidx="${optIdx}">${opt}</span>`).join('')}
+          </div>
+          <div class="feedback" id="quiz-fb-${idx}"></div>
+          <button class="check-btn" data-checkidx="${idx}">✅ উত্তর যাচাই করুন</button>
+        </div>
+      `;
+    });
+    container.innerHTML = html;
+    // event listeners
+    document.querySelectorAll('.check-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const idx = parseInt(btn.getAttribute('data-checkidx'));
+        const parentDiv = document.querySelector(`.quiz-item[data-qidx="${idx}"]`);
+        const selected = parentDiv.querySelector('.quiz-opt.selected');
+        const fbDiv = document.getElementById(`quiz-fb-${idx}`);
+        if (!selected) {
+          fbDiv.innerHTML = '<span style="color:#b55a2a;">❗ একটি উত্তর নির্বাচন করুন</span>';
+          return;
+        }
+        const selectedVal = parseInt(selected.getAttribute('data-optidx'));
+        const isCorrect = (selectedVal === megaQuiz[idx].correct);
+        const correctText = megaQuiz[idx].options[megaQuiz[idx].correct];
+        if (isCorrect) fbDiv.innerHTML = `<span style="color:#2f7d4a;">✅ সঠিক! '${correctText}' — ভালো মনে রেখেছেন।</span>`;
+        else fbDiv.innerHTML = `<span style="color:#bc542c;">❌ ভুল উত্তর। সঠিক উত্তর: ${correctText}</span>`;
+      });
+    });
+    document.querySelectorAll('.quiz-opt').forEach(opt => {
+      opt.addEventListener('click', function() {
+        const parentItem = this.closest('.quiz-item');
+        parentItem.querySelectorAll('.quiz-opt').forEach(o => o.classList.remove('selected'));
+        this.classList.add('selected');
+        const idx = parentItem.getAttribute('data-qidx');
+        const fbDiv = document.getElementById(`quiz-fb-${idx}`);
+        if (fbDiv) fbDiv.innerHTML = '';
+      });
+    });
+  }
+  renderBigQuiz();
+</script>
+</body>
+</html>
